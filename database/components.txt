@@ -1,0 +1,127 @@
+categories: Components
+
+16 GB DDR4 RAM | 2150
+Image: images/components/ddr4-ram-16gb.png
+Alt: 16 GB DDR4 RAM memory stick
+Description: 3200 MHz memory module.
+Pros:
+- Affordable way to speed up multitasking
+- Simple to install
+Cons:
+- Must match your motherboard
+- Does not improve storage speed
+
+1 TB NVMe SSD | 3780
+Image: images/components/nvme-ssd-1tb.jpg
+Alt: 1 TB NVMe SSD drive
+Description: Fast storage for boot and games.
+Pros:
+- Fast boot and loading times
+- Plenty of space
+Cons:
+- Costs more than a hard drive of the same size
+- Needs a free M.2 slot
+
+USB Flash Drive 64 GB | 350
+Image: images/components/usb-flash-64gb.jpg
+Alt: 64 GB USB flash drive
+Description: Pocket storage for files and backups.
+Pros:
+- Small and easy to carry
+- Cheap way to move files
+Cons:
+- Easy to lose
+- Slower than an SSD
+
+Jumper Wire Kit | 180
+Image: images/components/jumper-wire-kit.jpg
+Alt: 40-piece jumper wire kit
+Description: 40 pieces for breadboards and projects.
+Pros:
+- Great for electronics projects
+- Many pieces in one kit
+Cons:
+- Not for power or data cabling
+- Thin wires can loosen
+
+HDMI Cable 2 m | 320
+Image: images/components/hdmi-cable-2m.jpg
+Alt: 2 meter HDMI cable
+Description: Connects a laptop to a TV or monitor.
+Pros:
+- Carries video and audio in one cable
+- Long enough for a desk setup
+Cons:
+- Needs matching ports
+- Does not carry power
+
+65W USB-C Charger | 1290
+Image: images/components/usbc-charger-65w.jpg
+Alt: 65W USB-C fast charger
+Description: Charges laptops, phones and tablets.
+Pros:
+- One charger for laptop and phone
+- Fast charging
+Cons:
+- Bulkier than a phone charger
+- Needs a USB-C cable
+
+GeForce RTX 4060 8 GB GPU | 18990
+Image: images/components/rtx-4060-8gb.jpg
+Alt: Dual-fan GeForce RTX 4060 8 GB graphics card
+Description: 8 GB GDDR6 dual-fan graphics card with DLSS 3 frame generation and ray tracing.
+Pros:
+- Excellent 1080p and 1440p high-FPS gaming
+- Low 115W power draw runs cool and quiet
+- DLSS 3 and AV1 hardware encoding for streaming
+Cons:
+- 8 GB VRAM can fill up in 4K ultra textures
+- Uses PCIe 4.0 x8 interface
+
+AMD Ryzen 5 5600X CPU | 7490
+Image: images/components/ryzen-5-5600x.jpg
+Alt: AMD Ryzen 5 5600X 6-core processor
+Description: 6-core, 12-thread AM4 desktop processor up to 4.6 GHz boost clock with Wraith Stealth cooler.
+Pros:
+- Proven value king for gaming and productivity builds
+- Included stock cooler works out of the box
+- Supports affordable B550 motherboards and DDR4 RAM
+Cons:
+- No integrated graphics (requires dedicated GPU)
+- Uses last-gen AM4 socket
+
+650W 80+ Bronze Power Supply | 2890
+Image: images/components/psu-650w-bronze.jpg
+Alt: 650W 80+ Bronze certified PC power supply
+Description: Reliable 650W ATX power supply with quiet 120mm fan and flat black cables.
+Pros:
+- 80+ Bronze efficiency with full electrical protections
+- Enough wattage for mid-range RTX 4060/4070 builds
+- Clean flat cables improve airflow
+Cons:
+- Non-modular design leaves unused cables in the case
+- Not rated for flagship 450W GPUs
+
+B550M Pro WiFi Motherboard | 6290
+Image: images/components/b550m-pro-wifi.png
+Alt: B550M Pro WiFi Micro-ATX AM4 motherboard
+Description: Micro-ATX AM4 motherboard with built-in Wi-Fi 6, PCIe 4.0 M.2 slot, and 4 DDR4 DIMMs.
+Pros:
+- Built-in Wi-Fi 6 and Bluetooth 5.2
+- Two M.2 NVMe slots including PCIe 4.0 shield
+- BIOS Flashback button for easy CPU updates
+Cons:
+- Micro-ATX layout leaves tighter GPU clearance
+- No DDR5 support (DDR4 only)
+
+240mm ARGB Liquid Cooler | 3490
+Image: images/components/liquid-cooler-240mm.jpg
+Alt: 240mm ARGB all-in-one CPU liquid cooler
+Description: Dual-fan 240mm all-in-one water cooler with copper cold plate and addressable RGB lighting.
+Pros:
+- Keeps high-load CPUs quiet and cool
+- Fits Intel LGA1700/1200 and AMD AM4/AM5 sockets
+- Syncs ARGB lighting with major motherboard software
+Cons:
+- Needs 240mm radiator space at top or front of case
+- More moving parts than an air tower cooler

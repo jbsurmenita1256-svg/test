@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAIS Computer &amp; Gadgets — My Account</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pay-page">
+  <div class="pay-wrap">
+    <div class="auth-top">
+      <div class="hero-actions">
+        <a class="btn" href="index.html">Main Page</a>
+        <a class="btn green" href="shop.html">Enter Shop</a>
+        <a class="btn" href="seller.html">+ Sell Item</a>
+        <a class="btn" href="admin.html" id="acctAdminBtn" hidden>Admin Editor</a>
+      </div>
+      <div class="hero-actions">
+        <span id="acctHeaderTag" class="muted"></span>
+        <button class="btn" type="button" id="acctSignOutBtn" hidden>Sign Out</button>
+      </div>
+    </div>
+
+    <section class="home-card" id="acctLocked" hidden>
+      <h2>Sign In to View Your Account</h2>
+      <p>Log in or create a free WAIS account to view your profile, edit account details, and track your purchases and listings.</p>
+      <div class="hero-actions">
+        <a class="btn green" href="login.html">Go to Login</a>
+        <a class="btn" href="login.html?tab=register">Register</a>
+        <a class="btn" href="index.html">Back to Main Page</a>
+      </div>
+    </section>
+
+    <section class="pay-card" id="acctPanel" hidden>
+      <div class="acct-hero">
+        <div>
+          <div class="acct-badges">
+            <span class="acct-id-pill" id="acctIdBadge" hidden>USR-0000</span>
+            <span class="cat-label" id="acctRoleBadge">customer</span>
+          </div>
+          <h1 id="acctWelcome">My Account</h1>
+          <p class="muted" id="acctSubtitle"></p>
+        </div>
+        <div class="acct-stats">
+          <div class="acct-stat">
+            <strong id="statOrdersCount">0</strong>
+            <span>Purchases</span>
+          </div>
+          <div class="acct-stat">
+            <strong id="statSellsCount">0</strong>
+            <span>Items Sold</span>
+          </div>
+          <div class="acct-stat">
+            <strong id="statReviewsCount">0</strong>
+            <span>Reviews</span>
+          </div>
+        </div>
+      </div>
+
+      <p id="acctStatus" class="status-box" hidden></p>
+
+      <div class="acct-grid">
+
+        <div class="pay-box">
+          <h2>Account Profile &amp; Settings</h2>
+          <form id="acctEditForm" class="auth-form">
+            <label id="acctIdFieldWrap" hidden>User ID
+              <input type="text" id="acctIdInput" readonly class="readonly-input" />
+            </label>
+
+            <label>Display Name
+              <input type="text" id="acctNameInput" required minlength="2" placeholder="Your full name" />
+            </label>
+
+            <label>Google Email
+              <input type="text" id="acctEmailInput" readonly class="readonly-input" />
+            </label>
+
+            <div class="acct-divider"></div>
+            <p class="muted acct-pass-hint">Your account is secured via Google Sign-In. Email and password security are managed directly through your Google Account.</p>
+
+            <button class="btn green" type="submit">Save Display Name</button>
+          </form>
+        </div>
+
+        <div class="acct-history-col">
+
+          <div class="pay-box" id="purchases">
+            <div class="acct-box-head">
+              <h2>Purchase History</h2>
+              <a class="btn" href="shop.html">Shop More</a>
+            </div>
+            <div id="purchaseHistoryList" class="acct-history-list"></div>
+            <p class="empty" id="purchaseHistoryEmpty" hidden>No purchases yet. Checkout items in the shop to see your order history here.</p>
+          </div>
+
+          <div class="pay-box" id="sells">
+            <div class="acct-box-head">
+              <h2>Selling History</h2>
+              <a class="btn green" href="seller.html">+ Post Item</a>
+            </div>
+            <ul class="list" id="sellHistoryList"></ul>
+            <p class="empty" id="sellHistoryEmpty" hidden>You have not listed any products for sale yet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./account.js"></script>
+</body>
+</html>

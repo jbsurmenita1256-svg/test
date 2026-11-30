@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAIS — Sign In with Google</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-bg-backdrop" aria-hidden="true">
+    <img
+      src="images/wais-logo.jfif"
+      alt=""
+      class="auth-bg-logo"
+    />
+  </div>
+
+  <div class="auth-wrap">
+    <div class="auth-top">
+      <a class="btn" href="index.html">&larr; Main Page</a>
+      <div class="hero-actions">
+        <a class="btn green" href="shop.html" id="goShopBtn" hidden>Enter Shop</a>
+        <a class="btn" href="account.html" id="goAccountBtn" hidden>My Account</a>
+        <a class="btn" href="admin.html" id="goAdminBtn" hidden>Admin Editor</a>
+      </div>
+    </div>
+
+    <div class="auth-brand-top">
+      <img
+        src="images/wais-logo.jfif"
+        alt="WAIS Computer and Gadgets Logo"
+        class="auth-top-logo"
+      />
+    </div>
+
+    <div class="auth-card">
+      <div class="auth-brand-center">
+        <h1 class="auth-wais-mark">WAIS</h1>
+        <p class="auth-wais-sub">Computer &amp; Gadgets · Google Member Access</p>
+      </div>
+      <p id="sessionBox" class="status-box" hidden></p>
+
+      <div id="googleAuthPanel" class="google-auth-panel">
+        <p class="muted google-auth-copy">
+          Sign in or register instantly with your Google Account to unlock the WAIS Shop, track orders, post seller listings, and write verified reviews.
+        </p>
+
+        <button class="btn google-signin-btn" type="button" id="googleSignInBtn">
+          <svg class="google-g-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.65z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.44 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.28v3.1A12 12 0 0 0 12 24z"/>
+            <path fill="#FBBC05" d="M5.28 14.29A7.2 7.2 0 0 1 4.9 12c0-.8.14-1.57.38-2.29V6.61H1.28A12 12 0 0 0 0 12c0 1.94.46 3.77 1.28 5.39l4-3.1z"/>
+            <path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.94 1.19 15.23 0 12 0A12 12 0 0 0 1.28 6.61l4 3.1C6.23 6.87 8.88 4.76 12 4.76z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+      </div>
+
+      <p id="authMessage" class="auth-msg" role="status"></p>
+
+      <div class="auth-footer">
+        <button class="btn" type="button" id="logoutBtn" hidden>Sign Out</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./login.js"></script>
+</body>
+</html>

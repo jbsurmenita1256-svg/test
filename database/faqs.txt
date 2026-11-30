@@ -1,0 +1,8 @@
+# WAIS Computer & Gadgets - Store FAQs Database
+# Format: FaqID | Topic | Question | Answer | UpdatedDate
+FAQ-0001 | Warranties | How long is the warranty on laptops, components, and consoles? | Official WAIS store products include a 1-year limited manufacturer warranty plus a 7-day outright replacement guarantee for factory defects (keep original box and receipt). | 2026-11-29
+FAQ-0002 | Warranties | What does the warranty cover and what voids it? | Warranties cover hardware and factory defects under normal use. Physical damage, liquid spills, unauthorized repairs, or tampered serial seals are not covered. | 2026-11-29
+FAQ-0003 | Shipping | How fast do orders ship and what couriers do you use? | Orders confirmed before 2:00 PM ship the same business day. Metro deliveries arrive in 1 to 3 business days, while provincial shipments take 3 to 7 business days via insured courier. | 2026-11-29
+FAQ-0004 | Shipping | Can I pick up my order at the store instead of waiting for delivery? | Yes. Choose Store Pickup at checkout or message us with your order ID after payment so we can prepare your items for same-day showroom pickup. | 2026-11-29
+FAQ-0005 | Store Policies | What is your return and exchange policy? | Unopened items or items with confirmed factory defects may be returned or exchanged within 7 days of delivery when presented with the order reference and complete packaging. | 2026-11-29
+FAQ-0006 | Store Policies | Which payment methods are accepted at WAIS Computer & Gadgets? | We accept GCash QR, Maya QR, and InstaPay bank QR transfers. Simply scan the checkout QR code and submit your reference number for instant order confirmation. | 2026-11-29

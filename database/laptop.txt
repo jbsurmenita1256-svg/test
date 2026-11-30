@@ -1,0 +1,96 @@
+categories: Laptop
+
+Pink Slim 14 | 32990
+Image: images/laptops/pink-slim-14.jpg
+Alt: Pink Slim 14 laptop photo
+Description: 14-inch display, 8 GB RAM, 512 GB SSD.
+Pros:
+- Light and easy to carry
+- Good for school and office work
+- SSD makes it start quickly
+Cons:
+- 8 GB RAM limits heavy multitasking
+- No dedicated graphics card
+
+Studio Pro 16 | 64500
+Image: images/laptops/studio-pro-16.jpg
+Alt: Studio Pro 16 laptop photo
+Description: 16-inch display, 16 GB RAM, 1 TB SSD.
+Pros:
+- Large 16-inch display
+- 16 GB RAM handles editing and coding
+- 1 TB of storage
+Cons:
+- Heavier to carry around
+- The most expensive item in the store
+
+ACER Aspire Lite 15 AL15-72P-59YM Intel® Core™ i5 Laptop (Light Silver) | 70000
+Image: images/laptops/acer-aspire-lite-15.jpg
+Alt: ACER Aspire Lite 15 Intel Core i5 Light Silver laptop
+Description: 15.6-inch Full HD laptop powered by Intel Core i5 in sleek Light Silver.
+Pros:
+- Crisp 15.6-inch display for work and entertainment
+- Reliable Intel Core i5 everyday performance
+Cons:
+- Larger footprint in compact backpacks
+- Integrated graphics only
+
+MacBook Air 13" M2 | 56990
+Image: images/laptops/macbook-air-m2.jpg
+Alt: MacBook Air 13 M2 aluminum laptop
+Description: 13.6-inch Liquid Retina display, Apple M2 8-core CPU, 8 GB unified memory, 256 GB SSD.
+Pros:
+- Silent fanless design with up to 18 hours battery
+- Bright color-accurate Liquid Retina screen
+- Lightweight aluminum unibody at 1.24 kg
+Cons:
+- Only two Thunderbolt USB-C ports
+- Not upgradeable after purchase
+
+ASUS TUF Gaming A15 | 49990
+Image: images/laptops/asus-tuf-a15.jpg
+Alt: ASUS TUF Gaming A15 laptop with cyan backlit keyboard
+Description: 15.6-inch FHD 144Hz display, Ryzen 7 7435HS, RTX 4050 6 GB, 16 GB DDR5, 512 GB NVMe SSD.
+Pros:
+- Smooth 144Hz screen with dedicated RTX 4050 GPU
+- Dual-fan cooling and military-grade chassis
+- Upgradable RAM and extra M.2 SSD slot
+Cons:
+- Heavier chassis and 200W power brick
+- Shorter battery life while gaming
+
+Lenovo IdeaPad Slim 3 15 | 26990
+Image: images/laptops/lenovo-ideapad-slim-3.jpg
+Alt: Lenovo IdeaPad Slim 3 15.6-inch laptop
+Description: 15.6-inch FHD anti-glare display, Intel Core i3-N305, 8 GB RAM, 512 GB SSD, Windows 11.
+Pros:
+- Great budget value for students and remote work
+- Full-size keyboard with numeric keypad
+- Physical webcam privacy shutter
+Cons:
+- TN display viewing angles are modest
+- Not built for 3D gaming
+
+ASUS Vivobook 16 OLED | 44990
+Image: images/laptops/asus-vivobook-16-oled.jpg
+Alt: ASUS Vivobook 16 OLED creator laptop
+Description: 16-inch WUXGA OLED display, Intel Core i5-13500H, 16 GB RAM, 512 GB NVMe SSD.
+Pros:
+- Vivid 100% DCI-P3 OLED panel for photo editing
+- 180-degree lay-flat hinge and comfortable keyboard
+- Fast H-series processor
+Cons:
+- Glossy OLED screen reflects bright lights
+- Plastic lid picks up fingerprints
+
+HP Pavilion Aero 13 | 41990
+Image: images/laptops/hp-pavilion-aero-13.jpg
+Alt: HP Pavilion Aero 13 ultralight laptop
+Description: 13.3-inch WUXGA IPS anti-glare display, AMD Ryzen 5 7535U, 16 GB RAM, 512 GB SSD.
+Pros:
+- Ultra-lightweight under 1 kg magnesium-aluminum body
+- Bright 400-nit screen easy to read outdoors
+- All-day battery with USB-C charging
+Cons:
+- Compact speakers lack deep bass
+- Limited port selection without a dongle

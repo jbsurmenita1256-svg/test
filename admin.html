@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAIS — Admin Table Database Editor</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="admin-page">
+  <div class="admin-wrap">
+    <header class="admin-header">
+      <div>
+        <h1>Admin Table Database</h1>
+        <p id="adminWho" class="muted"></p>
+      </div>
+      <div class="admin-nav">
+        <a class="btn" href="index.html">Main Page</a>
+        <a class="btn" href="shop.html">Shop</a>
+        <a class="btn" href="account.html">Account</a>
+        <button class="btn" type="button" id="adminLogoutBtn">Sign Out</button>
+      </div>
+    </header>
+
+    <section class="home-card" id="adminLocked" hidden>
+      <h2>Admin Access Required</h2>
+      <p>Only administrator accounts can view and edit the WAIS database tables.</p>
+      <div class="hero-actions">
+        <a class="btn green" href="login.html">Go to Login</a>
+        <a class="btn" href="index.html">Back to Main Page</a>
+      </div>
+    </section>
+
+    <section id="adminPanel" hidden>
+      <div class="admin-toolbar">
+        <label>Select Database Table:
+          <select id="dbSelect" class="dropdown">
+            <option value="Laptop">Laptop (laptop.txt -> /laptop)</option>
+            <option value="Components">Components (components.txt -> /components)</option>
+            <option value="Accessories">Accessories (accessories.txt -> /accessories)</option>
+            <option value="Gaming Consoles">Gaming Consoles (gaming_consoles.txt -> /gaming_consoles)</option>
+            <option value="Users">Users &amp; Roles (/users)</option>
+            <option value="Orders">Customer Orders (orders.txt -> /orders)</option>
+            <option value="Reviews">Product Reviews (reviews.txt -> /reviews)</option>
+            <option value="FAQs">Company FAQs (faqs.txt -> /faqs)</option>
+            <option value="Messages">Contact Messages (messages.txt -> /messages)</option>
+          </select>
+        </label>
+
+        <div class="toolbar-btns">
+          <button class="btn green" type="button" id="saveBrowserBtn">Save Changes</button>
+          <button class="btn" type="button" id="transferTxtBtn">Transfer All .txt to Firestore</button>
+          <button class="btn" type="button" id="downloadTxtBtn">Download .txt</button>
+          <button class="btn" type="button" id="resetTableBtn">Reload from .txt</button>
+        </div>
+      </div>
+
+      <p id="adminStatus" class="status-box" hidden></p>
+
+      <form id="addProductForm" class="add-row-form">
+        <div class="add-row-head">
+          <h3>Add New Product Row</h3>
+          <span class="ratio-pill" id="newPcRatioBadge">Pros : Cons Ratio · 0 : 0 (1:1 Split)</span>
+        </div>
+        <div class="row-inputs row-inputs-product">
+          <input type="text" id="newName" class="span-4" placeholder="Product Name" required />
+          <input type="number" id="newPrice" class="span-2" placeholder="Price (₱)" min="0" required />
+          <input type="date" id="newDate" class="span-2" aria-label="Date added" required />
+          <input type="text" id="newImage" class="span-4" placeholder="Image src (e.g. images/laptops/laptop.jpg)" />
+          <input type="text" id="newAlt" class="span-4" placeholder="Alt text (default: Image not yet added)" />
+          <input type="text" id="newDesc" class="span-8" placeholder="Short description" />
+          <div class="pc-ratio-pair span-12">
+            <label class="pc-field pc-pros">
+              <span>Pros (separate with ;)</span>
+              <textarea id="newPros" rows="2" placeholder="e.g. Fast SSD; Lightweight; Great battery"></textarea>
+            </label>
+            <label class="pc-field pc-cons">
+              <span>Cons (separate with ;)</span>
+              <textarea id="newCons" rows="2" placeholder="e.g. Integrated graphics; No SD slot"></textarea>
+            </label>
+          </div>
+          <div class="span-12 row-submit-wrap">
+            <button class="btn green" type="submit">+ Add Row</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="addUserForm" class="add-row-form" hidden>
+        <h3>Google-Authenticated Users</h3>
+        <p class="muted">Users register automatically when they sign in with Google. Change a user's Role below and click "Save Changes" to grant or revoke admin access.</p>
+      </div>
+
+      <form id="addFaqForm" class="add-row-form" hidden>
+        <h3>Add New FAQ Entry</h3>
+        <div class="row-inputs">
+          <select id="newFaqTopic" class="dropdown" aria-label="FAQ topic">
+            <option value="Warranties">Warranties</option>
+            <option value="Shipping">Shipping</option>
+            <option value="Store Policies">Store Policies</option>
+          </select>
+          <input type="text" id="newFaqQuestion" placeholder="Frequently asked question" required />
+          <input type="text" id="newFaqAnswer" placeholder="Clear answer for customers" required />
+          <button class="btn green" type="submit">+ Add FAQ</button>
+        </div>
+      </form>
+
+      <div class="table-scroll">
+        <table class="admin-table" id="adminTable">
+          <thead id="tableHead"></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

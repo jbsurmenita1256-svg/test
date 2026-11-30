@@ -1,0 +1,129 @@
+categories: Accessories
+
+Wireless Earbuds | 2490
+Image: images/accessories/wireless-earbuds.jpg
+Alt: Wireless earbuds with charging case
+Description: 24-hour battery with a charging case.
+Pros:
+- 24-hour battery with the case
+- Small and cable-free
+Cons:
+- Easy to misplace
+- Battery wears down over the years
+
+Smart Watch S2 | 3990
+Image: images/accessories/smart-watch-s2.jpg
+Alt: Smart Watch S2 fitness watch
+Description: Heart-rate and sleep tracking.
+Pros:
+- Tracks heart rate and sleep
+- Health data on your wrist
+Cons:
+- Needs regular charging
+- Small screen
+
+Wireless Mouse | 590
+Image: images/accessories/wireless-mouse.jpg
+Alt: Wireless mouse
+Description: Quiet clicks, 12-month battery.
+Pros:
+- Low price
+- Quiet clicks
+- Long battery life
+Cons:
+- Stops working when the battery runs out
+- Not ideal for fast gaming
+
+Laptop Sleeve 14" | 750
+Image: images/accessories/laptop-sleeve-14.jpg
+Alt: 14-inch padded laptop sleeve
+Description: Padded, water-resistant sleeve.
+Pros:
+- Affordable protection
+- Water-resistant
+- Slim and light
+Cons:
+- Little protection from hard drops
+- Fits 14-inch laptops only
+
+Over-ear Headphones | 2890
+Image: images/accessories/over-ear-headphones.jpg
+Alt: Over-ear cushioned headphones
+Description: Cushioned ear cups for long listening.
+Pros:
+- Comfortable for long listening
+- Fuller sound than small earbuds
+Cons:
+- Bulky to carry
+- Ears can get warm
+
+Bluetooth Speaker | 1890
+Image: images/accessories/bluetooth-speaker.jpg
+Alt: Portable Bluetooth speaker
+Description: Portable sound for rooms and trips.
+Pros:
+- Fills a room with sound
+- Portable and wireless
+Cons:
+- Less private than headphones
+- Needs regular charging
+
+75% Wireless Mechanical Keyboard | 2990
+Image: images/accessories/mech-keyboard-75.jpg
+Alt: 75% wireless mechanical keyboard with sky-blue keycaps and knob
+Description: Tri-mode wireless gasket-mounted mechanical keyboard with hot-swappable switches and aluminum knob.
+Pros:
+- Creamy gasket typing feel with PBT keycaps
+- Connects via 2.4GHz dongle, Bluetooth, or USB-C
+- Hot-swappable sockets let you swap switches easily
+Cons:
+- Compact 75% layout removes the dedicated numpad
+- Needs charging every few weeks with RGB on
+
+27" IPS 165Hz Gaming Monitor | 9490
+Image: images/accessories/gaming-monitor-27.jpg
+Alt: 27-inch slim-bezel IPS 165Hz gaming monitor
+Description: 27-inch Full HD Fast IPS panel, 165Hz refresh rate, 1ms MPRT, height-adjustable stand.
+Pros:
+- Ultra-smooth 165Hz motion with vivid IPS colors
+- Ergonomic tilt, swivel, and height stand
+- Dual HDMI 2.0 and DisplayPort 1.4 inputs
+Cons:
+- Built-in speakers are basic
+- 1080p pixel density is sharpest from arm's length
+
+1080p Full HD Streaming Webcam | 1490
+Image: images/accessories/hd-webcam-1080p.jpg
+Alt: 1080p Full HD clip-on streaming webcam
+Description: Auto-focus 1080p 30fps USB webcam with dual noise-reducing mics and privacy cover.
+Pros:
+- Crisp video for Zoom classes, meetings, and streams
+- Built-in flip privacy cover and tripod thread
+- Plug-and-play USB with no drivers needed
+Cons:
+- Needs good room lighting for low-noise video
+- Fixed 30fps cap at full 1080p
+
+20000mAh 65W PD Power Bank | 1890
+Image: images/accessories/powerbank-20000mah.jpg
+Alt: 20000mAh 65W USB-C PD digital power bank
+Description: High-capacity 20,000mAh airline-safe battery pack with 65W USB-C PD laptop fast charging.
+Pros:
+- Charges ultrabooks, Steam Deck, Switch, and phones
+- Smart LED readout shows exact battery percentage
+- Two USB-C ports plus USB-A quick charge
+Cons:
+- Weighs around 420 g in a small sling bag
+- Requires a 65W wall brick to recharge quickly
+
+Aluminum Foldable Laptop Stand | 690
+Image: images/accessories/aluminum-laptop-stand.jpg
+Alt: Foldable anodized aluminum ergonomic laptop stand
+Description: 6-level adjustable anodized aluminum stand with anti-slip silicone pads and carry pouch.
+Pros:
+- Improves posture and keeps laptops cooler
+- Folds flat to slip into any backpack sleeve
+- Supports 10-inch tablets up to 17-inch laptops
+Cons:
+- Best paired with an external keyboard and mouse
+- Bare metal edges feel cool in cold rooms

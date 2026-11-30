@@ -1,0 +1,3 @@
+# WAIS Computer & Gadgets - Contact Messages Database
+# Format: MessageID | SenderName | SenderEmail | Topic | Message | Date | Status
+MSG-0001 | Carlo Reyes | carlo.reyes@example.com | Warranty & Repairs | Hi WAIS team, do you also clean and repaste gaming laptops in your showroom? | 2026-11-28 | Open

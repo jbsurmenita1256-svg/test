@@ -1,0 +1,127 @@
+categories: Gaming Consoles
+
+PlayStation 5 Slim | 35990
+Image: images/gaming-consoles/ps5-slim.png
+Alt: PlayStation 5 Slim console
+Description: Disc drive, 1 TB SSD, 4K gaming.
+Pros:
+- Strong exclusive games
+- Fast loading with the built-in SSD
+- Disc drive included
+Cons:
+- Expensive for the console alone
+- New games cost more than on PC
+
+PlayStation 5 Digital | 30990
+Image: images/gaming-consoles/ps5-digital.png
+Alt: PlayStation 5 Digital Edition console
+Description: Digital-only version, 1 TB SSD.
+Pros:
+- Lower price than the disc model
+- Same fast performance
+Cons:
+- No disc drive, digital games only
+- Cannot resell or lend games
+
+Xbox Series X | 34990
+Image: images/gaming-consoles/xbox-series-x.png
+Alt: Xbox Series X console
+Description: 1 TB SSD, 4K at up to 120 fps.
+Pros:
+- Very powerful hardware
+- Game Pass offers many games for a monthly fee
+Cons:
+- Fewer exclusive games
+- Large and heavy
+
+Xbox Series S | 19990
+Image: images/gaming-consoles/xbox-series-s.jpg
+Alt: Xbox Series S compact console
+Description: 512 GB SSD, compact and digital-only.
+Pros:
+- Cheaper way into Xbox
+- Small and quiet
+Cons:
+- No disc drive
+- Lower resolution than the Series X
+
+Nintendo Switch OLED | 18990
+Image: images/gaming-consoles/switch-oled.jpg
+Alt: Nintendo Switch OLED console
+Description: 7-inch OLED screen, TV and handheld modes.
+Pros:
+- Play on a TV or on the go
+- Bright OLED screen
+- Great for family and party games
+Cons:
+- Less powerful than PS5 or Xbox
+- Joy-Con drift can happen
+
+Nintendo Switch Lite | 11990
+Image: images/gaming-consoles/switch-lite.jpg
+Alt: Nintendo Switch Lite handheld console
+Description: Compact handheld-only Switch.
+Pros:
+- Lowest-priced Nintendo option
+- Light and portable
+Cons:
+- Handheld only, no TV mode
+- Controls cannot be detached
+
+Steam Deck OLED | 32990
+Image: images/gaming-consoles/steam-deck-oled.png
+Alt: Steam Deck OLED handheld PC
+Description: PC games on a handheld, OLED screen.
+Pros:
+- Plays a PC game library on the go
+- Large OLED screen
+Cons:
+- Battery drains fast on big games
+- Some games do not run well
+
+Retro Handheld Console | 3490
+Image: images/gaming-consoles/retro-handheld.jpg
+Alt: Retro handheld gaming console
+Description: Pocket console for classic retro games.
+Pros:
+- Very low price
+- Plays classic retro games
+Cons:
+- Build quality varies
+- Lower-quality screen and sound
+
+ASUS ROG Ally Z1 Extreme | 37990
+Image: images/gaming-consoles/rog-ally-z1.jpg
+Alt: ASUS ROG Ally Z1 Extreme white handheld gaming PC
+Description: 7-inch 120Hz FHD VRR touch screen, Ryzen Z1 Extreme, 16 GB LPDDR5, 512 GB SSD, Windows 11.
+Pros:
+- Plays AAA PC, Steam, and Xbox Game Pass titles anywhere
+- Bright 120Hz VRR screen eliminates screen tearing
+- Quiet Zero-Gravity dual-fan cooling
+Cons:
+- Battery lasts 1.5–2 hours in heavy AAA games
+- Windows interface takes small tweaks on a handheld
+
+DualSense Wireless Controller | 3890
+Image: images/gaming-consoles/dualsense-controller.jpg
+Alt: PlayStation 5 DualSense white wireless controller
+Description: Official PS5 wireless controller with haptic feedback, adaptive triggers, and built-in mic.
+Pros:
+- Immersive adaptive triggers and precise haptics
+- Works seamlessly on PS5, PC, iOS, and Android
+- Built-in 3.5mm headset jack and USB-C charging
+Cons:
+- Battery lasts 6–10 hours in haptic-heavy games
+- White finish needs occasional wiping
+
+Meta Quest 3S 128GB VR | 18990
+Image: images/gaming-consoles/meta-quest-3s.jpg
+Alt: Meta Quest 3S 128GB mixed-reality VR headset
+Description: Standalone mixed-reality headset powered by Snapdragon XR2 Gen 2 with Touch Plus controllers.
+Pros:
+- Wireless all-in-one VR with full-color passthrough
+- Sharp performance in Beat Saber, Batman, and PCVR
+- Includes two ergonomic Touch Plus controllers
+Cons:
+- Stock cloth strap benefits from an elite strap upgrade
+- 128 GB fills quickly with large VR titles

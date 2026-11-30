@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAIS Computer &amp; Gadgets — Seller Page</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pay-page">
+  <div class="pay-wrap">
+    <div class="auth-top">
+      <div class="hero-actions">
+        <a class="btn" href="shop.html">&larr; Back to Shop</a>
+        <a class="btn" href="account.html">My Account</a>
+        <a class="btn" href="index.html">Main Page</a>
+      </div>
+      <span id="sellerAccount" class="muted"></span>
+    </div>
+
+    <section class="home-card" id="sellerLocked" hidden>
+      <h2>Login Required to Sell</h2>
+      <p>Please log in or register first before posting an item for sale on WAIS Computer &amp; Gadgets.</p>
+      <div class="hero-actions">
+        <a class="btn green" href="login.html">Sign In with Google</a>
+      </div>
+    </section>
+
+    <section class="pay-card" id="sellerPanel" hidden>
+      <h1>Sell Your Gadget or Gear</h1>
+      <p class="muted">Customers can list laptops, PC parts, accessories, or consoles directly into the WAIS Shop.</p>
+
+      <div class="pay-grid">
+
+        <div class="pay-box">
+          <h2>Post an Item for Sale</h2>
+          <p id="sellStatus" class="status-box" hidden></p>
+
+          <form id="sellForm" class="auth-form">
+            <label>Category
+              <select id="sellCategory">
+                <option value="Laptop">Laptop</option>
+                <option value="Components">Components</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Gaming Consoles">Gaming Consoles</option>
+              </select>
+            </label>
+
+            <label>Product Name
+              <input type="text" id="sellName" placeholder="e.g. Used Mechanical Keyboard" required />
+            </label>
+
+            <label>Asking Price (&#8369;)
+              <input type="number" id="sellPrice" min="1" placeholder="e.g. 1500" required />
+            </label>
+
+            <label>Condition
+              <select id="sellCondition">
+                <option value="Brand New">Brand New</option>
+                <option value="Used - Like New">Used - Like New</option>
+                <option value="Used - Good">Used - Good</option>
+              </select>
+            </label>
+
+            <label>Image Link or File Path (optional)
+              <input type="text" id="sellImage" placeholder="e.g. images/accessories/keyboard.jpg" />
+            </label>
+
+            <label>Alt Text (optional)
+              <input type="text" id="sellAlt" placeholder="Default: Image not yet added" />
+            </label>
+
+            <label>Short Description
+              <textarea id="sellDesc" rows="2" placeholder="Specs, included box, or item condition notes..."></textarea>
+            </label>
+
+            <label>Pros (optional, separate with ;)
+              <input type="text" id="sellPros" placeholder="e.g. Complete with box; Works smoothly" />
+            </label>
+
+            <label>Cons (optional, separate with ;)
+              <input type="text" id="sellCons" placeholder="e.g. Minor scratch; No receipt" />
+            </label>
+
+            <button class="btn green" type="submit">Post Item to Shop</button>
+          </form>
+        </div>
+
+        <div class="pay-box">
+          <h2>My Listed Items</h2>
+          <ul class="list" id="myListings"></ul>
+          <p class="empty" id="myListingsEmpty">You have not posted any items yet. Fill out the form to list your item in the shop.</p>
+          <div class="seller-actions">
+            <a class="btn green" href="shop.html">View Items in Shop</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./seller.js"></script>
+</body>
+</html>

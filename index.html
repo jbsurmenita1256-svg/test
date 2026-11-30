@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAIS Computer &amp; Gadgets — Official Home</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="landing-page">
+
+  <header class="landing-header">
+    <a class="brand-lockup" href="index.html">
+      <img
+        src="images/wais-logo.jfif"
+        alt="WAIS Computer and Gadgets Logo"
+        class="brand-logo"
+      />
+      <span>WAIS Computer &amp; Gadgets</span>
+    </a>
+
+    <nav class="landing-nav" aria-label="Main navigation">
+      <a href="#deals">Great Deals</a>
+      <a href="#spec-compare">Compare Specs</a>
+      <a href="#spin-perks">Daily Spin</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact Us</a>
+      <a href="login.html" id="navAccessLink">Sign In with Google</a>
+      <a class="btn green" href="shop.html" id="navShopBtn" hidden>Enter Shop</a>
+      <a class="btn" href="admin.html" id="navAdminBtn" hidden>Admin Editor</a>
+    </nav>
+  </header>
+
+  <main class="landing-main">
+
+    <section class="hero">
+      <div class="hero-overlay">
+        <div class="hero-brand-row">
+          <img
+            src="images/wais-logo.jfif"
+            alt="WAIS Computer and Gadgets emblem"
+            class="hero-emblem"
+          />
+          <div>
+            <h1>WAIS Computer &amp; Gadgets</h1>
+            <p class="hero-sub">_INSERT TEXT HERE_ (Add your main company slogan or short welcome message here.)</p>
+          </div>
+        </div>
+
+        <div class="hero-actions" id="heroAuthControls">
+          <a class="btn green" href="login.html" id="heroLoginBtn">Sign In with Google</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="deals landing-deals" aria-label="Featured deal ticker">
+      <div class="deals-banner-head">
+        <span class="deals-pill">HOT DEALS</span>
+        <strong>Featured Tech Promos &amp; Big Savings</strong>
+      </div>
+      <div class="track" id="homeDealsTrack"></div>
+    </section>
+
+    <section class="landing-section" id="categories">
+      <div class="section-row">
+        <h2 class="section-heading">Browse by Category</h2>
+        <span class="muted">Pick a category to jump straight into the catalog.</span>
+      </div>
+      <div class="cat-showcase" id="homeCategoriesGrid"></div>
+    </section>
+
+    <section class="landing-section deals-spotlight" id="deals">
+      <div class="section-row">
+        <div class="deals-heading-wrap">
+          <span class="deals-pill">LIMITED PROMOS</span>
+          <h2 class="section-heading">Great Deals &amp; Promos</h2>
+        </div>
+        <span class="muted">Log in to unlock full shop access and grab these discounts.</span>
+      </div>
+      <div class="ads-grid" id="homeAdsGrid"></div>
+    </section>
+
+    <section class="landing-section" id="spec-compare">
+      <div class="compare-studio-shell">
+        <div class="section-row">
+          <div>
+            <h2 class="section-heading">Interactive Spec Comparisons</h2>
+            <p class="muted">Toggle between 2 or 3 items to compare battery life, connectivity, weight, and price side by side.</p>
+          </div>
+        </div>
+        <div id="homeCompareStudio"></div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="spin-perks">
+      <div class="playground-shell">
+        <div class="playground-head">
+          <div>
+            <h2 class="section-heading">Daily Spin &amp; Win</h2>
+            <p class="muted">Spin the pastel prize wheel for an instant WAIS voucher you can redeem right in your cart.</p>
+          </div>
+          <div class="playground-actions">
+            <button class="btn green" type="button" id="homeOpenSpinBtn">Daily Spin Wheel</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="company">
+      <h2 class="section-heading">About Our Company</h2>
+      <div class="home-sections">
+        <article class="home-card">
+          <h3>Who We Are</h3>
+          <p>_INSERT TEXT HERE_ (Introduce WAIS Computer &amp; Gadgets, your history, and who you serve.)</p>
+        </article>
+
+        <div class="home-grid">
+          <article class="home-card">
+            <h3>Our Function &amp; Services</h3>
+            <p>_INSERT TEXT HERE_ (Explain what your company does—selling laptops, PC components, accessories, gaming consoles, repairs, or upgrades.)</p>
+          </article>
+
+          <article class="home-card">
+            <h3>Store &amp; Lot Description</h3>
+            <p>_INSERT TEXT HERE_ (Describe your physical store lot, showroom space, location landmarks, and pickup area.)</p>
+          </article>
+
+          <article class="home-card">
+            <h3>Mission &amp; Customer Promise</h3>
+            <p>_INSERT TEXT HERE_ (Share your quality guarantee, warranty details, and customer support hours.)</p>
+          </article>
+        </div>
+
+        <div class="home-card faq-panel" id="companyFaq">
+          <div class="faq-head">
+            <div>
+              <h3>Frequently Asked Questions</h3>
+              <p class="muted">Find answers about warranties, shipping, and store policies.</p>
+            </div>
+            <a class="btn" href="admin.html?table=FAQs" id="faqManageBtn" hidden>Manage FAQs</a>
+          </div>
+          <div class="faq-filters" id="faqFilters" role="tablist" aria-label="Filter FAQs by topic"></div>
+          <div class="faq-list" id="homeFaqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="contact">
+      <div class="section-row">
+        <div>
+          <h2 class="section-heading">Contact Us</h2>
+          <p class="muted">Have a question about stock, custom PC builds, warranty claims, or pickup orders? Send us a quick message.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <article class="home-card contact-info-card">
+          <h3>Reach WAIS Support</h3>
+          <p class="muted">Our friendly showroom and technical staff reply within 1 business day.</p>
+          <dl class="contact-details-list">
+            <div>
+              <dt>Email Support</dt>
+              <dd><a href="mailto:support@waisgadgets.ph">support@waisgadgets.ph</a></dd>
+            </div>
+            <div>
+              <dt>Phone &amp; Viber</dt>
+              <dd><a href="tel:+639175550192">+63 917 555 0192</a></dd>
+            </div>
+            <div>
+              <dt>Showroom Hours</dt>
+              <dd>Mon – Sat · 9:00 AM – 7:00 PM</dd>
+            </div>
+            <div>
+              <dt>Pickup Location</dt>
+              <dd>_INSERT TEXT HERE_ (Store Address &amp; Landmark)</dd>
+            </div>
+          </dl>
+          <div class="contact-quick-links">
+            <a class="btn" href="#companyFaq">Read FAQs</a>
+            <a class="btn" href="mailto:support@waisgadgets.ph">Email Directly</a>
+          </div>
+        </article>
+
+        <article class="home-card contact-form-card">
+          <h3>Send Us a Message</h3>
+          <p id="contactStatus" class="status-box" hidden></p>
+          <form id="contactForm" class="auth-form">
+            <div class="contact-form-row">
+              <label>Your Name
+                <input type="text" id="contactName" placeholder="Juan Dela Cruz" required minlength="2" />
+              </label>
+              <label>Email Address
+                <input type="email" id="contactEmail" placeholder="you@example.com" required />
+              </label>
+            </div>
+            <label>Topic
+              <select id="contactTopic">
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Order & Shipping">Order &amp; Shipping</option>
+                <option value="Warranty & Repairs">Warranty &amp; Repairs</option>
+                <option value="PC Builder Advice">PC Builder Advice</option>
+                <option value="Seller Listing">Seller Listing</option>
+              </select>
+            </label>
+            <label>Message
+              <textarea id="contactMessage" rows="4" placeholder="Tell us what gadget, build, or order you need help with..." required minlength="5"></textarea>
+            </label>
+            <button class="btn green" type="submit">Send Message</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-section" id="access">
+      <div class="gate-card">
+        <div>
+          <h2 id="gateTitle">Login or Register to Enter the Shop</h2>
+          <p id="gateText">
+            Create a free WAIS account or sign in to browse all Laptops, Components, Accessories,
+            Gaming Consoles, compare products, and place orders.
+          </p>
+        </div>
+        <div class="hero-actions" id="gateActions">
+          <a class="btn green" href="login.html">Sign In with Google</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <p>WAIS Computer &amp; Gadgets · _INSERT TEXT HERE_ (Address / Contact / Business Hours) · <a href="#contact">Contact Us</a></p>
+  </footer>
+
+  <section class="compare" id="homeSpinModal" aria-label="Daily voucher wheel" hidden>
+    <div class="backdrop" id="homeSpinBackdrop"></div>
+    <div class="cmp-window spin-window" role="dialog" aria-label="Daily Spin Wheel">
+      <div class="cmp-head">
+        <h2>Daily Spin &amp; Win</h2>
+        <button class="btn" type="button" id="homeSpinCloseBtn">Close</button>
+      </div>
+      <div class="spin-body" id="homeSpinBody"></div>
+    </div>
+  </section>
+
+  <aside class="sticky-quick-bar" id="homeStickyBar" aria-label="Featured quick-add bar" hidden></aside>
+
+  <div class="toast" id="homeToast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./home.js"></script>
+</body>
+</html>

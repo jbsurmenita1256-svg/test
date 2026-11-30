@@ -1,0 +1,7 @@
+# WAIS Computer & Gadgets - Product Reviews Database
+# Format: ReviewID | ProductName | UserID | UserName | Rating | Comment | Date
+REV-0001 | Pink Slim 14 | USR-0000 | Mia Santos | 5 | Super light for school and boots up in seconds! Love the pastel finish. | 2026-11-22
+REV-0002 | Wireless Earbuds | USR-0000 | Carlo Reyes | 5 | Clear mic for calls and the charging case lasts all week. | 2026-11-23
+REV-0003 | 1 TB NVMe SSD | USR-0000 | Hannah Cruz | 5 | Upgraded my laptop and games load twice as fast now. | 2026-11-24
+REV-0004 | Nintendo Switch OLED | USR-0000 | Paolo Mendoza | 5 | Screen colors pop like crazy in handheld mode. Worth every peso. | 2026-11-25
+REV-0005 | 75% Wireless Mechanical Keyboard | USR-0000 | Bea Lim | 4 | Creamy typing feel and love the volume knob. Wireless pairing is instant. | 2026-11-26

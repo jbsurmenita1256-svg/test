@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAIS Computer &amp; Gadgets — Shop</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="auth-wrap" id="shopLocked" hidden>
+    <div class="auth-card">
+      <h1>Shop Access Locked</h1>
+      <p>Please log in or register first before entering the WAIS Computer &amp; Gadgets shop.</p>
+      <div class="hero-actions">
+        <a class="btn green" href="login.html">Sign In with Google</a>
+        <a class="btn" href="index.html">Back to Main Page</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="app" id="shopApp" hidden>
+    <nav class="sidebar" aria-label="Main">
+      <a class="home" href="index.html">MAIN PAGE</a>
+      <ul>
+        <li class="group">
+          <a href="#inventory" data-view="inventory" data-cat="all">Shop Inventory</a>
+          <ul class="sub">
+            <li><a href="#laptop" data-view="inventory" data-cat="Laptop">Laptop</a></li>
+            <li><a href="#components" data-view="inventory" data-cat="Components">Components</a></li>
+            <li><a href="#accessories" data-view="inventory" data-cat="Accessories">Accessories</a></li>
+            <li><a href="#consoles" data-view="inventory" data-cat="Gaming Consoles">Gaming Consoles</a></li>
+          </ul>
+        </li>
+        <li><a href="#builder" data-view="builder">PC Builder</a></li>
+        <li><a href="#help" data-view="help">Help &amp; Settings</a></li>
+        <li><a href="#language" data-view="language">Language</a></li>
+        <li><a href="#orders" data-view="orders">Customer Order</a></li>
+        <li><a href="seller.html">Sell an Item</a></li>
+        <li><a href="account.html" id="navAccount">Account</a></li>
+        <li id="adminNavItem" hidden><a href="admin.html" class="admin-link">Admin Editor</a></li>
+        <li><a href="#signout" id="shopSignOut">Sign Out</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="topbar">
+        <div class="logo">
+          <img src="images/wais-logo.jfif" alt="WAIS Logo" class="topbar-logo" />
+          <span>WAIS<br />Philippines</span>
+        </div>
+
+        <input
+          id="searchInput"
+          class="search"
+          type="search"
+          placeholder="Search products..."
+          aria-label="Search products"
+        />
+
+        <select id="categorySelect" class="dropdown" aria-label="Category filter">
+          <option value="all">All Categories</option>
+          <option value="Laptop">Laptop</option>
+          <option value="Components">Components</option>
+          <option value="Accessories">Accessories</option>
+          <option value="Gaming Consoles">Gaming Consoles</option>
+        </select>
+
+        <a class="btn" href="seller.html" id="sellNavBtn">+ Sell Item</a>
+        <button class="btn" type="button" data-view="favorites" id="favBtn">&#9733; Favorites</button>
+        <button class="btn" type="button" data-view="subscription" id="subBtn">Subscription</button>
+        <button class="btn" type="button" data-view="cart" id="cartBtn">&#128722; Cart</button>
+      </header>
+
+      <section class="deals" aria-label="Discounted products">
+        <div class="track" id="dealsTrack"></div>
+      </section>
+
+      <div class="content">
+
+        <section class="view active" id="view-inventory">
+          <div class="inv-head">
+            <div>
+              <h2 id="inventoryTitle">Product Inventory</h2>
+              <p class="tip">Tap any product to inspect specs, or click &#9995; on two items to compare.</p>
+            </div>
+            <span class="inv-count" id="inventoryCount"></span>
+          </div>
+
+          <div class="inv-toolbar">
+            <div class="cat-pills" id="quickCatTabs" role="tablist" aria-label="Quick category filter">
+              <button type="button" class="cat-pill active" data-quick-cat="all">All</button>
+              <button type="button" class="cat-pill" data-quick-cat="Laptop">Laptop</button>
+              <button type="button" class="cat-pill" data-quick-cat="Components">Components</button>
+              <button type="button" class="cat-pill" data-quick-cat="Accessories">Accessories</button>
+              <button type="button" class="cat-pill" data-quick-cat="Gaming Consoles">Gaming Consoles</button>
+            </div>
+
+            <div class="inv-controls">
+              <div class="segmented-toggle" id="cardSpecsToggle" role="group" aria-label="Card display density">
+                <button type="button" class="seg-btn active" data-density="compact" aria-pressed="true">Compact</button>
+                <button type="button" class="seg-btn" data-density="expanded" aria-pressed="false">Quick Specs</button>
+              </div>
+              <button type="button" class="btn" id="openCompareBtn">Compare Specs</button>
+              <button type="button" class="btn" id="openBuilderBtn">PC Builder</button>
+              <button type="button" class="btn" id="openSpinBtn">Daily Spin</button>
+              <button type="button" class="btn sale-toggle" id="saleOnlyBtn" aria-pressed="false">On Sale Only</button>
+              <select id="sortSelect" class="dropdown" aria-label="Sort products">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid" id="productGrid"></div>
+          <p class="empty" id="noResults" hidden>No products match your search or category.</p>
+          <div class="sticky-quick-bar shop-sticky-bar" id="shopStickyQuickBar" aria-label="Quick add bar" hidden></div>
+        </section>
+
+        <section class="view" id="view-builder">
+          <div class="inv-head">
+            <div>
+              <h2>PC Builder Studio</h2>
+              <p class="tip">Mix and match WAIS parts with live socket, memory, and PSU wattage checks.</p>
+            </div>
+            <div class="builder-presets">
+              <button type="button" class="btn green" id="presetGamerBtn">Ryzen RTX Gamer Preset</button>
+              <button type="button" class="btn" id="presetUpgradeBtn">Essentials Upgrade Kit</button>
+              <button type="button" class="btn" id="builderClearBtn">Clear All</button>
+            </div>
+          </div>
+
+          <div class="builder-layout">
+            <div class="builder-slots" id="builderSlots"></div>
+            <aside class="builder-summary" id="builderSummary"></aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-help">
+          <h2>Help &amp; Settings</h2>
+          <details>
+            <summary>How do I add an item to my cart?</summary>
+            <p>Press "Add to cart" on a product, then open Cart at the top.</p>
+          </details>
+          <details>
+            <summary>How do I remove an item?</summary>
+            <p>Press the same button again, or click Remove in the Cart view.</p>
+          </details>
+          <details>
+            <summary>How do I compare two or three products?</summary>
+            <p>Click the &#9995; icon on 2 or 3 product cards (or press Compare Specs) to compare battery life, connectivity, weight, and price side by side.</p>
+          </details>
+          <div class="help-contact-box">
+            <div>
+              <strong>Need direct help from WAIS?</strong>
+              <p class="muted">Message our support team for stock checks, PC builder advice, or warranty inquiries.</p>
+            </div>
+            <a class="btn green" href="index.html#contact">Contact Us</a>
+          </div>
+        </section>
+
+        <section class="view" id="view-language">
+          <h2>Language</h2>
+          <div class="langs">
+            <label><input type="radio" name="lang" value="en" checked /> English</label>
+            <label><input type="radio" name="lang" value="fil" /> Filipino</label>
+            <label><input type="radio" name="lang" value="ceb" /> Cebuano</label>
+          </div>
+        </section>
+
+        <section class="view" id="view-orders">
+          <h2>Customer Order</h2>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>Order</th><th>Item</th><th>Status</th></tr>
+              </thead>
+              <tbody id="ordersBody">
+                <tr><td>#1001</td><td>Wireless Mouse</td><td>Delivered</td></tr>
+                <tr><td>#1002</td><td>1 TB NVMe SSD</td><td>Shipped</td></tr>
+                <tr><td>#1003</td><td>Pink Slim 14</td><td>Processing</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="view" id="view-favorites">
+          <h2>Favorites</h2>
+          <ul class="list" id="favList"></ul>
+          <p class="empty" id="favEmpty">No favorites yet. Press "Favorite" on a product.</p>
+        </section>
+
+        <section class="view" id="view-cart">
+          <h2>Cart</h2>
+          <ul class="list" id="cartList"></ul>
+          <p class="empty" id="cartEmpty">Your cart is empty. Press "Add to cart" on a product.</p>
+          <div id="cartSummary" hidden>
+            <form id="promoForm" class="promo-row">
+              <input type="text" id="promoInput" placeholder="Promo code (try WAIS10 or CUTE5)" aria-label="Promo code" />
+              <button class="btn" type="submit">Apply</button>
+              <button class="btn" type="button" id="cartSpinBtn">Spin Wheel</button>
+            </form>
+            <p id="promoMsg" class="promo-msg" hidden></p>
+            <div class="cart-breakdown">
+              <p class="pay-row"><span>Subtotal</span><strong id="cartSubtotal">&#8369;0</strong></p>
+              <p class="pay-row" id="cartPlanRow" hidden><span>Plan Discount</span><strong id="cartPlanDiscount">-&#8369;0</strong></p>
+              <p class="pay-row" id="cartPromoRow" hidden><span>Promo Voucher</span><strong id="cartPromoDiscount">-&#8369;0</strong></p>
+              <p class="total-line">Total: <strong id="cartTotal">&#8369;0</strong></p>
+            </div>
+            <button class="btn green" type="button" id="checkoutBtn">Place Order</button>
+          </div>
+        </section>
+
+        <section class="view" id="view-subscription">
+          <h2>Subscription</h2>
+          <div class="plans">
+            <label class="plan">
+              <input type="radio" name="plan" value="0" checked />
+              <span><b>Basic</b><br />&#8369;199 / month<br />Free shipping</span>
+            </label>
+            <label class="plan">
+              <input type="radio" name="plan" value="0.05" />
+              <span><b>Plus</b><br />&#8369;399 / month<br />5% off all items</span>
+            </label>
+            <label class="plan">
+              <input type="radio" name="plan" value="0.10" />
+              <span><b>Pro</b><br />&#8369;699 / month<br />10% off + early access</span>
+            </label>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <section class="compare" id="compareModal" aria-label="Product comparison" hidden>
+    <div class="backdrop" id="compareBackdrop"></div>
+    <div class="cmp-window cmp-studio-window" role="dialog" aria-label="Interactive Spec Comparisons">
+      <div class="cmp-head">
+        <div>
+          <h2>Interactive Spec Comparisons</h2>
+          <p class="muted">Compare 2 or 3 items side by side across battery life, connectivity, weight, and price.</p>
+        </div>
+        <button class="btn" type="button" id="compareCloseBtn">Close</button>
+      </div>
+      <div id="compareStudioBody"></div>
+    </div>
+  </section>
+
+  <section class="compare" id="detailModal" aria-label="Product details" hidden>
+    <div class="backdrop" id="detailBackdrop"></div>
+    <div class="cmp-window detail-window" role="dialog" aria-label="Product details">
+      <div class="cmp-head">
+        <span class="cat-label" id="detailMeta"></span>
+        <button class="btn" type="button" id="detailCloseBtn">Close</button>
+      </div>
+      <div class="detail-grid">
+        <div class="detail-media" id="detailMedia"></div>
+        <div class="detail-body">
+          <h2 id="detailTitle"></h2>
+          <div class="detail-price-row" id="detailPriceRow"></div>
+          <p class="detail-desc" id="detailDesc"></p>
+
+          <div class="segmented-toggle detail-tabs" id="detailContentTabs" role="tablist" aria-label="Product details sections">
+            <button type="button" class="seg-btn active" data-detail-tab="specs" role="tab" aria-selected="true">Specs</button>
+            <button type="button" class="seg-btn" data-detail-tab="proscons" role="tab" aria-selected="false">Pros &amp; Cons</button>
+            <button type="button" class="seg-btn" data-detail-tab="reviews" role="tab" aria-selected="false">Reviews</button>
+          </div>
+
+          <div class="detail-tab-panel" id="detailTabSpecs">
+            <div class="detail-spec-grid" id="detailSpecsGrid"></div>
+            <div class="spec-accordion" id="detailSpecAccordion">
+              <button type="button" class="spec-acc-btn" id="detailAccBtn" aria-expanded="false">
+                <span>Warranty &amp; Care Highlights</span>
+                <span class="spec-acc-chevron" aria-hidden="true">&#9662;</span>
+              </button>
+              <div class="spec-acc-panel" id="detailAccPanel" hidden>
+                <p class="muted" id="detailWarrantyCopy"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-tab-panel" id="detailTabProsCons" hidden>
+            <div class="detail-proscons">
+              <div>
+                <h4 class="pro-h">Pros</h4>
+                <ul id="detailPros"></ul>
+              </div>
+              <div>
+                <h4 class="con-h">Cons</h4>
+                <ul id="detailCons"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-tab-panel" id="detailTabReviews" hidden>
+            <div class="detail-reviews">
+              <div class="detail-reviews-head">
+                <h4>Customer Reviews</h4>
+                <span class="rating-pill" id="detailRatingPill">No ratings yet</span>
+              </div>
+              <div id="detailReviewsList" class="detail-reviews-list"></div>
+              <form id="detailReviewForm" class="detail-review-form">
+                <div class="star-picker" id="detailStarPicker" aria-label="Select rating"></div>
+                <input type="text" id="detailReviewInput" placeholder="Write a comment on this product..." required />
+                <button class="btn green" type="submit">Post</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="detail-actions">
+            <button class="btn" type="button" id="detailFavBtn">&#9825; Favorite</button>
+            <button class="btn" type="button" id="detailCompareBtn">&#9995; Compare</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-sticky-bar" id="detailStickyBar">
+        <div class="detail-sticky-info">
+          <strong id="detailStickyTitle"></strong>
+          <span id="detailStickyPrice"></span>
+        </div>
+        <div class="detail-sticky-controls">
+          <span class="qty-box" aria-label="Quick add quantity">
+            <button type="button" class="qty-btn" id="detailQtyMinus" aria-label="Decrease quantity">&minus;</button>
+            <span class="qty-val" id="detailQtyVal">1</span>
+            <button type="button" class="qty-btn" id="detailQtyPlus" aria-label="Increase quantity">+</button>
+          </span>
+          <button class="btn green" type="button" id="detailCartBtn">Add to cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="compare" id="spinModal" aria-label="Daily voucher wheel" hidden>
+    <div class="backdrop" id="spinBackdrop"></div>
+    <div class="cmp-window spin-window" role="dialog" aria-label="Daily Spin Wheel">
+      <div class="cmp-head">
+        <h2>Daily Spin &amp; Win</h2>
+        <button class="btn" type="button" id="spinCloseBtn">Close</button>
+      </div>
+      <div class="spin-body" id="spinBody"></div>
+    </div>
+  </section>
+
+  <div class="tray" id="compareTray" hidden>
+    <span id="compareMsg"></span>
+    <button class="btn green" type="button" id="compareOpenNowBtn">Compare</button>
+    <button class="btn" type="button" id="compareClearBtn">Clear picks</button>
+  </div>
+
+  <div class="toast" id="shopToast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./shop.js"></script>
+</body>
+</html>

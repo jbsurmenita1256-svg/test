@@ -1,0 +1,12 @@
+Put your product image files (.jpg, .png, .webp, .svg) into the matching category folder:
+
+- images/laptops/          (Laptops)
+- images/components/       (RAM, SSDs, cables, chargers)
+- images/accessories/      (Earbuds, watches, mice, sleeves, audio)
+- images/gaming-consoles/  (PS5, Xbox, Switch, handhelds)
+- images/backgrounds/      (Site wallpapers and banners)
+
+Example:
+If you put "laptop.jpg" inside "images/laptops/", type:
+images/laptops/laptop.jpg
+into the Image: line in database/*.txt or the "Image src" box in admin.html.

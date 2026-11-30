@@ -1,0 +1,4 @@
+# WAIS Computer & Gadgets - Orders Database
+# Format: OrderID | UserID | BuyerName | Date | Method | RefNo | Total | Items | Status
+ORD-1001 | USR-0001 | Admin | 2026-11-24 | GCash QR | GC-884120 | 590 | Wireless Mouse x1 | Delivered
+ORD-1002 | USR-0001 | Admin | 2026-11-26 | Maya QR | MY-442910 | 2835 | 1 TB NVMe SSD x1 | Shipped
